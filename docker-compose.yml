@@ -1,0 +1,44 @@
+services:
+
+  # ==========================================
+  # Backend - FastAPI
+  # ==========================================
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+
+    container_name: resume-score-backend
+
+    env_file:
+      - ./backend/.env
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - ./backend/uploads:/app/uploads
+      - ./backend/vectorstore:/app/vectorstore
+
+    restart: unless-stopped
+
+
+  # ==========================================
+  # Frontend - React + Nginx
+  # ==========================================
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+
+    container_name: resume-score-frontend
+
+    ports:
+      - "80:80"
+
+    depends_on:
+      - backend
+
+    restart: unless-stopped

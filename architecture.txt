@@ -1,0 +1,70 @@
+                         Resume
+                           │
+                           ▼
+                    Resume Parser
+                           │
+                           │
+                           ▼
+                   Text Preprocessing
+                           │
+                           │
+Job Description ───────► JD Parser
+                           │
+                           ▼
+                    AI ATS Engine
+                           │
+                           │
+              ┌────────────┼────────────┐
+              │            │            │
+              ▼            ▼            ▼
+        Skill Extraction  Keyword     Requirement
+                          Extraction    Extraction
+              │            │            │
+              └────────────┼────────────┘
+                           │
+                           ▼
+                  Semantic Matching
+                           │
+                           ▼
+                  Keyword Matching
+                           │
+                           ▼
+                  Embedding Similarity
+                           │
+                           ▼
+                    LLM Reasoning
+                           │
+                           ▼
+                    ATS Score Engine
+                           │
+          ┌────────────────┼─────────────────┐
+          │                │                 │
+          ▼                ▼                 ▼
+     Matched Skills   Missing Skills   Missing Keywords
+          │                │                 │
+          └────────────────┼─────────────────┘
+                           │
+                           ▼
+                 Resume Quality Analysis
+                           │
+             ┌─────────────┼─────────────┐
+             │             │             │
+             ▼             ▼             ▼
+         Strengths     Weaknesses     Feedback
+             │             │             │
+             └─────────────┼─────────────┘
+                           │
+                           ▼
+                  AI Suggestions
+                           │
+                           ▼
+                  Resume Rewrite Engine
+                           │
+                           ▼
+                ATS-Optimized Resume
+                           │
+                           ▼
+                     React Results
+                           │
+                           ▼
+                  Copy Resume Content
